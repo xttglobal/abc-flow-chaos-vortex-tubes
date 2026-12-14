@@ -1,0 +1,31 @@
+name = "ABCFlow"
+version = "0.1.0"
+defaultTargets = ["ABCFlowPaper1Release", "ABCFlowPaper41Release"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "81a5d257c8e410db227a6665ed08f64fea08e997"
+
+[[require]]
+name = "Foundations"
+path = "Foundations"
+
+[[lean_lib]]
+name = "ABCFlow"
+globs = ["ABCFlow"]
+
+[[lean_lib]]
+name = "ActualHorseshoeIntegration"
+roots = ["ActualAdmissibleIntegration", "ActualEntryMargin", "ActualExitMargins", "ActualHorseshoeIntegration", "AdmissibleConeCover", "AnchoredBlockSource", "AnchoredConeBounds", "AnchoredConeSource", "CanonicalProjectedEvent", "ConeWindowData", "CorrelatedSectionField", "CorrelatedSectionFieldRange", "EventPositionBox", "FastConeCell", "FastConeStep", "FlexibleConeGraph", "Leg0CertifiedCone", "Leg0ProjectedModels", "Leg0ScalarData", "Leg0ScalarQuarter0", "Leg0ScalarQuarter1", "Leg0ScalarQuarter2", "Leg0ScalarQuarter3", "Leg1CertifiedCone", "Leg1ProjectedModels", "Leg1ScalarData", "Leg1ScalarQuarter0", "Leg1ScalarQuarter1", "Leg1ScalarQuarter2", "Leg1ScalarQuarter3", "Leg2CertifiedCone", "Leg2ProjectedModels", "Leg2ScalarData", "Leg2ScalarQuarter0", "Leg2ScalarQuarter1", "Leg2ScalarQuarter2", "Leg2ScalarQuarter3", "Leg3CertifiedCone", "Leg3ProjectedModels", "Leg3ScalarData", "Leg3ScalarQuarter0", "Leg3ScalarQuarter1", "Leg3ScalarQuarter2", "Leg3ScalarQuarter3", "Leg4CertifiedCone", "Leg4ProjectedModels", "Leg4ScalarData", "Leg4ScalarQuarter0", "Leg4ScalarQuarter1", "Leg4ScalarQuarter2", "Leg4ScalarQuarter3", "Leg6CertifiedCone", "Leg6ProjectedModels", "Leg6ScalarData", "Leg6ScalarQuarter0", "Leg6ScalarQuarter1", "Leg6ScalarQuarter2", "Leg6ScalarQuarter3", "Leg7CertifiedCone", "Leg7ProjectedModels", "Leg7ScalarData", "Leg7ScalarQuarter0", "Leg7ScalarQuarter1", "Leg7ScalarQuarter2", "Leg7ScalarQuarter3", "Leg8CertifiedCone", "Leg8ProjectedModels", "Leg8ScalarData", "Leg8ScalarQuarter0", "Leg8ScalarQuarter1", "Leg8ScalarQuarter2", "Leg8ScalarQuarter3", "M0CertifiedCone", "M0CorrelatedEventBounds", "M0ProjectedEventBounds", "ReadConeCell", "ReadConeCover", "ReadSharedCone", "RectangleCover", "ScalarProjectedEvent", "ScalarTangentStep", "ScalarTangentTrace", "ScalarTangentTube", "SharedConeBlock", "SharedConeCell", "SharedConeCore", "TightNominalBox", "TimeProjectedTangentTube", "TimeProjectedVariation"]
+
+[[lean_lib]]
+name = "ABCFlowRelease"
+
+[[lean_lib]]
+name = "ABCFlowPaper1Release"
+globs = ["ABCFlowPaper1Release"]
+
+[[lean_lib]]
+name = "ABCFlowPaper41Release"
+globs = ["ABCFlowPaper41Release"]

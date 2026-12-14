@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this formalisation, please cite the paper and this repository."
+title: "Chaos, KAM vortex tubes, and transverse heteroclinic geometry in the equal-parameter ABC flow: Lean formalisation"
+authors:
+  - given-names: Julius
+    family-names: Chandler
+    affiliation: XTT
+    orcid: "https://orcid.org/0009-0002-4023-0380"
+repository-code: "https://github.com/xttglobal/abc-flow-chaos-vortex-tubes"
+license: Apache-2.0
+version: "1.0.0"
+date-released: 2026-12-13
+keywords:
+  - "ABC flow"
+  - "uniformly hyperbolic horseshoe"
+  - "topological entropy"
+  - "KAM vortex tubes"
+  - "transverse heteroclinic connections"
+  - "computer-assisted proof"

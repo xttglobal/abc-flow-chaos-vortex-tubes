@@ -1,0 +1,31 @@
+/-
+Copyright (c) 2026 XTT. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+-/
+import ABCFlow.Leg2Data.Q0TangentState39
+import ABCFlow.Leg2Data.Q0TangentState38
+import ABCFlow.Leg2Trace.Q0Step38
+
+/-! Both original N0 chart-direction derivatives through this physical step. -/
+
+set_option autoImplicit false
+
+namespace ABCFlow.Leg2Tangent.Q0
+
+def step38 : QuadraticTangentStepCertificate where
+  position := ABCFlow.Leg2Trace.Q0.step38
+  inputBox := box38
+  outputBox := box39
+  tubeBox := ![![⟨(26137876067687 : ℚ) / 1152921504606846976, (30384984343225 : ℚ) / 1152921504606846976⟩, ⟨(-16468108172109 : ℚ) / 1152921504606846976, (-6769105635335 : ℚ) / 576460752303423488⟩, ⟨(18068998008097 : ℚ) / 1152921504606846976, (20872839331609 : ℚ) / 1152921504606846976⟩], ![⟨(15643451071313 : ℚ) / 144115188075855872, (37657346456887 : ℚ) / 288230376151711744⟩, ⟨(-100475839985377 : ℚ) / 144115188075855872, (-800532634237529 : ℚ) / 1152921504606846976⟩, ⟨(-605710589416643 : ℚ) / 1152921504606846976, (-572520204323505 : ℚ) / 1152921504606846976⟩]]
+
+set_option maxHeartbeats 128000000 in
+set_option maxRecDepth 65536 in
+theorem step38_accepted : step38.check = true := by
+  apply step38.check_of_parts ABCFlow.Leg2Trace.Q0.step38_accepted
+  constructor
+  · intro j i
+    fin_cases j <;> fin_cases i <;> decide +kernel
+  · intro j i
+    fin_cases j <;> fin_cases i <;> decide +kernel
+
+end ABCFlow.Leg2Tangent.Q0

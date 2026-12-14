@@ -1,0 +1,49 @@
+{
+ "brackets": {
+  "03_covering.leg.M-1_to_M0": [
+   16.032935725,
+   16.038707361
+  ],
+  "03_covering.leg.M-2_to_M-1": [
+   15.844724195,
+   15.850425972
+  ],
+  "03_covering.leg.M-3_to_M-2": [
+   15.827158369,
+   15.832918442
+  ],
+  "03_covering.leg.M0_to_M1": [
+   8.491755342,
+   8.497021593
+  ],
+  "03_covering.leg.M1_to_M2": [
+   23.514325347,
+   23.520849252
+  ],
+  "03_covering.leg.M2_to_M3": [
+   15.971986344,
+   15.978460006
+  ],
+  "03_covering.leg.M3_to_N0": [
+   15.839183987,
+   15.845149399
+  ],
+  "03_covering.leg.N0_to_M-3": [
+   15.8258115,
+   15.831648573
+  ],
+  "03_covering.leg.N0_to_N0": [
+   15.8258115,
+   15.831648573
+  ]
+ },
+ "claim_file": "proof/claims/03_covering.json",
+ "claim_file_sha256": "985c4c58e0d89109aef499e05e7eae7cf2ef66a66e6ce9d237e7ddc1723bb4bf",
+ "claim_revision": 5,
+ "decimals": 9,
+ "does_not_establish": "The declared bracket is wider than implementation 1's certified enclosure, so passing this predicate does NOT dual-engine-confirm either sharper implementation-1 endpoint. It does certify that the true first-return time lies in the common declared bracket. In particular, implementation 1 alone certifies the sharper global upper bound 23.5208393, while the common M1_to_M2 upper endpoint is 23.520849252; passing this predicate says nothing about the sharper digits. The final dual-engine weighted entropy bound uses every declared per-leg upper endpoint, and proof/GLUE.md v5 uses the common maximum tau_decl+ = 23.520849252 for the independent coarse check.",
+ "pad": 1e-05,
+ "predicate": "BOTH engines' whole-source first-return time enclosures must be STRICT subsets of the declared bracket for the leg. Overlap between the two engines' own enclosures is never a verdict.",
+ "rule": "declared = [floor_9p(impl1_lo - 1e-05), ceil_9p(impl1_hi + 1e-05)], with [impl1_lo, impl1_hi] the certified time_enclosure of the frozen revision-5 covering claim of the same id",
+ "schema": "declared_conservative_time_brackets/1"
+}

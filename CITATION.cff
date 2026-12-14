@@ -17,3 +17,14 @@ keywords:
   - "KAM vortex tubes"
   - "transverse heteroclinic connections"
   - "computer-assisted proof"
+preferred-citation:
+  type: unpublished
+  title: "Chaos, KAM vortex tubes, and transverse heteroclinic geometry in the equal-parameter ABC flow"
+  authors:
+    - given-names: Julius
+      family-names: Chandler
+      affiliation: XTT
+      orcid: "https://orcid.org/0009-0002-4023-0380"
+  doi: "10.5281/zenodo.25175901"
+  url: "https://doi.org/10.5281/zenodo.25175901"
+  year: 2026

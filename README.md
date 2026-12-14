@@ -1,6 +1,6 @@
 # Chaos, KAM vortex tubes, and transverse heteroclinic geometry in the equal-parameter ABC flow
 
-Paper: *Chaos, KAM vortex tubes, and transverse heteroclinic geometry in the equal-parameter ABC flow* (link to be added).
+Paper: *Chaos, KAM vortex tubes, and transverse heteroclinic geometry in the equal-parameter ABC flow* ([doi:10.5281/zenodo.25175901](https://doi.org/10.5281/zenodo.25175901)).
 
 Julius Chandler, XTT. The results, proofs and Lean formalisation in the paper and in this repository were produced by AI systems in research directed by the author at XTT.
 
